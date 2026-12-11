@@ -1,10 +1,10 @@
 tables:
   customers:
-    enable: true
+    enabled: true
     rules:
-     - check_null_customer_name.sql
-     - check_duplicate_customer_email.sql
-  Orders:
-    enable: true
+      - check_null_customer_name.sql
+      - duplicate_customer_email.sql
+  orders:
+    enabled: true
     rules:
       - check_null_order_date.sql
